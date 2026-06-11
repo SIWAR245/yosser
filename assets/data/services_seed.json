@@ -1,0 +1,38 @@
+[
+  {
+    "uid": "eng_alexix_001",
+    "name": "Alexix",
+    "email": "alexix@yosser.tn",
+    "password": "password123",
+    "role": "Ingénieur",
+    "speciality": "Cultures maraîchères",
+    "region": "Tunis",
+    "description": "Ingénieur agronome spécialisé dans les cultures maraîchères et l'optimisation des rendements.",
+    "imagePath": "assets/images/contact_alexix.png",
+    "isAvailable": true
+  },
+  {
+    "uid": "eng_adam_002",
+    "name": "Adam",
+    "email": "adam@yosser.tn",
+    "password": "password123",
+    "role": "Agronome",
+    "speciality": "Fertilisation",
+    "region": "Ariana",
+    "description": "Consultant terrain pour suivi de production, fertilisation et santé des sols.",
+    "imagePath": "assets/images/service_engineer_2.png",
+    "isAvailable": true
+  },
+  {
+    "uid": "off_rcb_001",
+    "name": "RCB ETUDE",
+    "email": "contact@rcb.tn",
+    "password": "password123",
+    "role": "Bureau d’étude",
+    "speciality": "Études techniques",
+    "region": "Sfax",
+    "description": "Bureau d’étude agricole pour dossiers techniques, plans de financement et projets d’investissement.",
+    "imagePath": "assets/images/service_office_1.png",
+    "isAvailable": true
+  }
+]

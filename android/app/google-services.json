@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876935663305",
+    "project_id": "yosser-2c657",
+    "storage_bucket": "yosser-2c657.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876935663305:android:01ae9321d1f2993f1cc718",
+        "android_client_info": {
+          "package_name": "com.yosser.yosser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHy-0usZr2gwaqeEIJb5qY4hVXChTbJtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
